@@ -1,0 +1,3 @@
+train: 13813 sentences, 263777 tokens
+dev: 799 sentences, 12480 tokens
+test: 977 sentences, 16499 tokens

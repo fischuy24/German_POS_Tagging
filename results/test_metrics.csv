@@ -1,0 +1,11 @@
+﻿group,model,correct,total,accuracy_percent
+Overall,Baseline,14633,16499,88.69
+Overall,HMM,14588,16499,88.42
+Known,Baseline,13750,14567,94.39
+Known,HMM,13505,14567,92.71
+Unknown,Baseline,883,1932,45.70
+Unknown,HMM,1083,1932,56.06
+Known singleton,Baseline,729,792,92.05
+Known singleton,HMM,414,792,52.27
+Known frequent,Baseline,13021,13775,94.53
+Known frequent,HMM,13091,13775,95.03

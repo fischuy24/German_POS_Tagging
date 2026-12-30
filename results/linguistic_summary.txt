@@ -1,0 +1,21 @@
+Day 6: Selected aggregate linguistic error patterns
+Source: Day 5 test_errors.csv (at least one model incorrect)
+Rows: 2760
+HMM fixed: 849
+HMM regressed: 894
+
+PRON -> DET
+Baseline: 131
+HMM: 39
+
+Lowercase das with gold PRON (baseline always predicts DET)
+Occurrences: 36
+Baseline correct: 0
+HMM correct: 28
+
+NOUN -> PROPN
+Baseline: 109
+HMM: 480
+HMM unknown: 268
+HMM known singleton: 92
+HMM known frequent: 120

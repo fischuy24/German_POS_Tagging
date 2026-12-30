@@ -1,0 +1,53 @@
+Day 5: Final Test Set Evaluation
+Test sentences: 977
+
+Model accuracy comparison:
+
+Overall:
+Baseline: 88.69% (14633/16499)
+HMM: 88.42% (14588/16499)
+HMM - Baseline: -0.27 pp
+
+Known:
+Baseline: 94.39% (13750/14567)
+HMM: 92.71% (13505/14567)
+HMM - Baseline: -1.68 pp
+
+Unknown:
+Baseline: 45.70% (883/1932)
+HMM: 56.06% (1083/1932)
+HMM - Baseline: +10.35 pp
+
+Known singleton:
+Baseline: 92.05% (729/792)
+HMM: 52.27% (414/792)
+HMM - Baseline: -39.77 pp
+
+Known frequent:
+Baseline: 94.53% (13021/13775)
+HMM: 95.03% (13091/13775)
+HMM - Baseline: +0.51 pp
+
+Prediction outcomes:
+Both correct: 13739
+Both wrong: 1017
+HMM regressed: 894
+HMM fixed: 849
+
+Top POS confusions:
+
+Baseline:
+PROPN -> NOUN: 407
+ADJ -> NOUN: 325
+VERB -> NOUN: 275
+PRON -> DET: 131
+NOUN -> PROPN: 109
+
+HMM:
+NOUN -> PROPN: 480
+VERB -> PROPN: 209
+ADJ -> PROPN: 178
+PROPN -> NOUN: 124
+VERB -> AUX: 86
+
+Selected candidate cases: 16

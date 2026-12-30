@@ -1,0 +1,17 @@
+
+Day 4: HMM POS Tagging
+Evaluation dataset: Development set
+Decoding algorithm: Viterbi
+Smoothing alpha: 0.1
+Rare word cutoff: 1
+Training vocabulary: 49498
+Retained vocabulary: 15164
+Number of POS tags: 17
+
+Overall accuracy: 88.81% (11084/12480)
+Known word accuracy: 92.85% (10370/11169)
+Unknown word accuracy: 54.46% (714/1311)
+
+Ambiguity experiment:
+[('Er', 'PRON'), ('kauft', 'VERB'), ('das', 'DET'), ('Buch', 'NOUN'), ('.', 'PUNCT')]
+[('Er', 'PRON'), ('kauft', 'VERB'), ('das', 'PRON'), ('.', 'PUNCT')]

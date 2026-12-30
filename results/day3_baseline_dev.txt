@@ -1,0 +1,17 @@
+Day 3: Most Frequent Tag Baseline
+Evaluation dataset: Development set
+Vocabulary size: 49498
+Default tag: NOUN
+Tag counts for 'das': {'PRON': 251, 'SCONJ': 15, 'DET': 1463}
+
+Overall accuracy: 89.26% (11140/12480)
+Known word accuracy: 94.24% (10526/11169)
+Unknown word accuracy: 46.83% (614/1311)
+
+Ambiguity experiment:
+[('Er', 'PRON'), ('kauft', 'NOUN'), ('das', 'DET'), ('Buch', 'NOUN'), ('.', 'PUNCT')]
+[('Er', 'PRON'), ('kauft', 'NOUN'), ('das', 'DET'), ('.', 'PUNCT')]
+
+Diagnostic for 'kauft':
+In training vocabulary: False
+Tag counts: {}

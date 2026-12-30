@@ -1,0 +1,5 @@
+# Optional dependencies for the Day 1 spaCy demonstration only.
+# The statistical taggers and evaluation use Python's standard library.
+spacy==3.7.5
+thinc==8.2.5
+numpy<2
