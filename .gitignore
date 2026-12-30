@@ -1,0 +1,14 @@
+# Virtual environment and IDE metadata
+venv/
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Raw corpus
+data/*.conllu
+
+# Detailed error records
+results/test_errors.csv
+results/sample_error_cases.csv
